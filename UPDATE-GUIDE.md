@@ -15,3 +15,13 @@ heres a sneaky peeky
 6/11/22
 i fixed the sinking oh my god yes lets go
 
+-UPDATE 3: another one
+6/13/22
+i won't be doing these monthly. i just didn't work on the game. but liam and the entirety of Earth Entropy zone is completed.
+
+another sneak peek
+
+![Screenshot (12)](https://user-images.githubusercontent.com/102939012/173431467-f5c6d1bf-0597-4828-9f06-c59a1c571491.png)
+
+
+
