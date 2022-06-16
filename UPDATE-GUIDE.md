@@ -23,5 +23,15 @@ another sneak peek
 
 ![Screenshot (12)](https://user-images.githubusercontent.com/102939012/173431467-f5c6d1bf-0597-4828-9f06-c59a1c571491.png)
 
+-UPDATE 4: fusion time
+6/15/22
+sllllluuuuurrrppppppppp. yummy, what a refreshing taste of success. sniper tf2 real???
+
+sneek peak? peek sneak?
+
+![Screenshot (13)](https://user-images.githubusercontent.com/102939012/173976035-df1a8d65-7d5d-454b-9004-81f2cbcdd3f7.png)
+![l0_duo1](https://user-images.githubusercontent.com/102939012/173976041-8a1fbb7a-df6b-4842-bd13-32ca8c3325d6.png)
+
+
 
 
