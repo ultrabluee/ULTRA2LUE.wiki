@@ -32,6 +32,17 @@ sneek peak? peek sneak?
 ![Screenshot (13)](https://user-images.githubusercontent.com/102939012/173976035-df1a8d65-7d5d-454b-9004-81f2cbcdd3f7.png)
 ![l0_duo1](https://user-images.githubusercontent.com/102939012/173976041-8a1fbb7a-df6b-4842-bd13-32ca8c3325d6.png)
 
+-UPDATE 5: scary larry
+6/10/22
+we almost done, candy time
+
+you already know the joke
+
+![l0_mr2](https://user-images.githubusercontent.com/102939012/174693267-1836d5f4-ff52-4d83-bc38-0cdcb1d9c026.png)
+![Screenshot (15)](https://user-images.githubusercontent.com/102939012/174693289-1df71f32-30a2-4143-8318-c900f0252074.png)
+![Screenshot (14)](https://user-images.githubusercontent.com/102939012/174693309-c3223296-9a43-42bb-b63a-a6c9d6006826.png)
+
+
 
 
 
