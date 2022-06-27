@@ -42,7 +42,12 @@ you already know the joke
 ![Screenshot (15)](https://user-images.githubusercontent.com/102939012/174693289-1df71f32-30a2-4143-8318-c900f0252074.png)
 ![Screenshot (14)](https://user-images.githubusercontent.com/102939012/174693309-c3223296-9a43-42bb-b63a-a6c9d6006826.png)
 
+-UPDATE 6: punk rock
+6/26/22
+that fella WAS TOO BIG!!! I WILL NOT ALLOW IT!!! AAAAAA
 
+i am like the only one who see this these are my insane ramblings
 
+![Screenshot (16)](https://user-images.githubusercontent.com/102939012/175871488-95589fd5-32f9-4711-8762-440ed956a9e9.png)
 
 
