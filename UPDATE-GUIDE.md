@@ -59,3 +59,15 @@ its just me.
 ![Screenshot (23)](https://user-images.githubusercontent.com/102939012/176985673-662d636b-bc9e-4c6b-8911-2cc65194d049.png)
 ![Screenshot (24)](https://user-images.githubusercontent.com/102939012/176985678-df33671c-f190-4e74-9389-92cc02151f5f.png)
 
+-RELEASE/UPDATE 8: where are the enemies
+7/2/22
+
+yippee it finally here
+https://ultrabluee.github.io/ULTRA2LUE/
+one thing you may notice is no enemies??? what?? well i thought it would be for the best to remove them since i thought they didn't fit ULTRABLUE and definitely not this one
+
+lol
+
+![Screenshot (25)](https://user-images.githubusercontent.com/102939012/177019250-42146102-f1a9-4653-9a08-0410e76506dd.png)
+
+
