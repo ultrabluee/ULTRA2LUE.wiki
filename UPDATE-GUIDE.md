@@ -50,4 +50,12 @@ i am like the only one who see this these are my insane ramblings
 
 ![Screenshot (16)](https://user-images.githubusercontent.com/102939012/175871488-95589fd5-32f9-4711-8762-440ed956a9e9.png)
 
+-UPDATE 7: close to release
+7/1/22
+release is tommorow. sadly, FINAL TONY had to be nerfed, due to ULTRA2LUE not being able to keep up with all the lag and it was way too difficult. The final result will still be awesome because i did fix a lot of bugs and lag problems. Thanks and bye.
+
+its just me.
+
+![Screenshot (23)](https://user-images.githubusercontent.com/102939012/176985673-662d636b-bc9e-4c6b-8911-2cc65194d049.png)
+![Screenshot (24)](https://user-images.githubusercontent.com/102939012/176985678-df33671c-f190-4e74-9389-92cc02151f5f.png)
 
