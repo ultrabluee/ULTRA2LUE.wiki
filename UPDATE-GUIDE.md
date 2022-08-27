@@ -70,4 +70,9 @@ lol
 
 ![Screenshot (25)](https://user-images.githubusercontent.com/102939012/177019250-42146102-f1a9-4653-9a08-0410e76506dd.png)
 
+-WHAT HAPPENED NEXT/UPDATE 9-9.5: marking it up and new game starting up
+yo i made a new version of the game at this link https://ultrabluee.github.io/ULTRA2LUEMARKEDUP/
+its not much of a change its just a built in replay option and cool new background and shit. go look at the rebirth devlog its cool and im gonna actually update it more
+
+see you there
 
