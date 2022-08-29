@@ -4,7 +4,7 @@ CANONICAL appearances:
 
 Dragon and Knight
 
-Ultrablue
+Ultrablue: Rebirth
 
 Ultra2lue
 
@@ -13,7 +13,7 @@ CANONICAL? appearances:
 
 fortnite
 
-Ultrablue: Cowboy Blue Dating Simulator
+Ultrablue: Cowboy Blue Adventures
 
 (https://ultrabluee.github.io/ULTRABLUE/)
 
