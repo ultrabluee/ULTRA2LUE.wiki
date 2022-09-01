@@ -77,3 +77,8 @@ its not much of a change its just a built in replay option and cool new backgrou
 
 see you there
 
+-UPDATE 10: RELEASE 3 HAS DROPPED
+
+another new version with cool stuff.
+link:
+
