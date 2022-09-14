@@ -77,8 +77,12 @@ its not much of a change its just a built in replay option and cool new backgrou
 
 see you there
 
--UPDATE 10: RELEASE 3 HAS DROPPED
+-UPDATE 10: spriting... again?
 
-another new version with cool stuff.
-link:
+what? im back? yeah. Its ULTRA2LUE: PLUS.
+
+i guess its time for more sprites.
+![l0_fingor2](https://user-images.githubusercontent.com/102939012/190100486-cc5e6e95-e5f9-4131-8ee5-08ca965009dd.png)
+![l0_NINEu2plusUBER4](https://user-images.githubusercontent.com/102939012/190100519-06dfc160-a819-4326-a9d2-858ec4c9863a.png)
+![l0_gravestone1](https://user-images.githubusercontent.com/102939012/190100545-dd60f03e-1acc-4bef-8312-a8e8af259482.png)
 
