@@ -98,3 +98,11 @@ ULTRA2LUE: PLUS
 This is awesome right off the bat fixed a bug and added some cool stuff...
 
 ![Screenshot (210)](https://user-images.githubusercontent.com/102939012/195489278-18e57a91-9e0e-4f23-9abb-8858a633bae1.png)
+
+-UPDATE 12: music
+
+I added some new music. thats kinda it except for some text.
+all of the music are bangers though.
+
+![Screenshot (213)](https://user-images.githubusercontent.com/102939012/197107846-e8778e79-e729-43a4-9baf-185d15fc054f.png)
+
