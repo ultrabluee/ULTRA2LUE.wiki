@@ -106,3 +106,10 @@ all of the music are bangers though.
 
 ![Screenshot (213)](https://user-images.githubusercontent.com/102939012/197107846-e8778e79-e729-43a4-9baf-185d15fc054f.png)
 
+-UPDATE 13: dewott no more?
+
+Well guys, its officially happened. Ultrablue is no longer about stupid ass pokemon. Blue is no longer... the dewott. Well anyways heres a teaser
+
+![Screenshot (214)](https://user-images.githubusercontent.com/102939012/197371297-b384b5e0-8683-4d30-b241-822fde55d3ce.png)
+
+
