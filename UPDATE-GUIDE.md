@@ -111,5 +111,7 @@ all of the music are bangers though.
 Well guys, its officially happened. Ultrablue is no longer about stupid ass pokemon. Blue is no longer... the dewott. Well anyways heres a teaser
 
 ![Screenshot (214)](https://user-images.githubusercontent.com/102939012/197371297-b384b5e0-8683-4d30-b241-822fde55d3ce.png)
+![download (1)](https://user-images.githubusercontent.com/102939012/197628098-6f29fe86-a419-45d1-a711-7c0373717152.png)
+
 
 
