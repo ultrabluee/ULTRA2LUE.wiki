@@ -4,5 +4,6 @@ https://ultrabluee.github.io/ULTRA2LUE/
 
 NEW VERSION: https://ultrabluee.github.io/ULTRA2LUEMARKEDUP/
 
-![42ea4e63aa544ab3155b52b28661ab08](https://user-images.githubusercontent.com/102939012/177018702-058a029b-f2f0-4441-8354-0cea3bf9775a.png)
+![download (1)](https://user-images.githubusercontent.com/102939012/197627888-d5a0ba4f-41af-4581-b027-a006cacba59d.png)
+
 
