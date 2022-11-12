@@ -113,5 +113,10 @@ Well guys, its officially happened. Ultrablue is no longer about stupid ass poke
 ![Screenshot (214)](https://user-images.githubusercontent.com/102939012/197371297-b384b5e0-8683-4d30-b241-822fde55d3ce.png)
 ![download (1)](https://user-images.githubusercontent.com/102939012/197628098-6f29fe86-a419-45d1-a711-7c0373717152.png)
 
+-UPDATE 14.5: sprites again again again and bugs
 
+nine + ten equal twelve
 
+![Screenshot (249)](https://user-images.githubusercontent.com/102939012/201452343-d6a530ce-f91c-4e6f-b159-9619b08456d7.png)
+![201451311-559a355c-eb1a-4fff-9e55-8d31d16fa146](https://user-images.githubusercontent.com/102939012/201452348-2213a905-24d2-427e-96d9-36b717d2a9ff.png)
+![201451317-7186b3b5-a718-4596-89a5-7257921dd153](https://user-images.githubusercontent.com/102939012/201452351-456bb033-dd5f-43f9-9593-61efaf08c946.png)
