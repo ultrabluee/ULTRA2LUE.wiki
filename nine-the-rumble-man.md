@@ -1,4 +1,6 @@
-a fusion of dewott and greninja that is a water dark type. very cool awesome
+a master of the sparks within the soul... but not yet the master of all.
+
+ very cool awesome
 
 and for this guy SOMEONE cough cough quandavious bingleton cough cough hired him to KILL blue the dewott
 
