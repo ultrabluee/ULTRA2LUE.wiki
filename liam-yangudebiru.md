@@ -1,4 +1,4 @@
-little fella and brother of blue the dewott. he is a boss in this game, but no enemy.
+EXTREME CRIMINAL OF DEATH OF FIRE and lil bro of blue yangudebiru. he is a boss in this game, but no enemy.
 
 some sprites:
 
