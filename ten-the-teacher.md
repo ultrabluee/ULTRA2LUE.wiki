@@ -1,4 +1,4 @@
-shes a goober. shes like the knuckles' to nines sonic.
+shes a goober. shes the strongest bounty hunter alive
 
 sprites in ULTRA2LUE: PLUS
 ![l0_homiesex1](https://user-images.githubusercontent.com/102939012/190100111-93218db9-1e3c-41c2-95b0-9c5aa3ee2074.png)
