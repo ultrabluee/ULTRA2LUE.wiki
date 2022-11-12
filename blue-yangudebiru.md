@@ -19,4 +19,4 @@ Ultrablue: Cowboy Blue Adventures
 
 (https://ultrabluee.github.io/ULTRABLUE/)
 
-![loading](https://user-images.githubusercontent.com/102939012/166512811-430227f0-9287-4249-a9c3-cb535eb4b027.png)
+![download (1)](https://user-images.githubusercontent.com/102939012/197627888-d5a0ba4f-41af-4581-b027-a006cacba59d.png)
