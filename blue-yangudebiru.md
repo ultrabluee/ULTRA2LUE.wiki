@@ -1,12 +1,14 @@
-blue the dewott is the coolest motherfuck ever. he is blue and a dewott. he is the star of ultrablue that sinks through the earth sometimes.
+blue yangudebiru is the coolest motherfuck ever. he is blue HE IS BLUE???. he is the star of ultrablue that sinks through the earth sometimes.
 
 CANONICAL appearances:
 
-Dragon and Knight
+ULTRABLUE CROSS (SERIES)
 
 Ultrablue: Rebirth
 
 Ultra2lue
+
+Ultra2lue+
 
 
 CANONICAL? appearances:
