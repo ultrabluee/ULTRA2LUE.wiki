@@ -127,10 +127,18 @@ nine + ten equal twelve
 
 -UPDATE 16: hellscape
 
-1.2.23 (epic redditor swag w)
+1.22.23 (epic redditor swag w)
 
 
 
 ![Screenshot (293)](https://user-images.githubusercontent.com/102939012/210163946-813d5894-1a41-4f79-8793-c184165f3775.png)
 
 ![Screenshot (271)](https://user-images.githubusercontent.com/102939012/210163945-758480ac-beb6-40b4-aa70-84c350cb018f.png)
+
+-UPDATE 17: big one
+
+biggest update yet... shot rework les GOOOO
+(screenshot not actual gameplay lel)
+![Screenshot (299)](https://user-images.githubusercontent.com/102939012/212456848-323d6e19-9f9a-4b2e-afad-ba00706b851f.png)
+
+
