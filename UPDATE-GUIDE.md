@@ -141,4 +141,10 @@ biggest update yet... shot rework les GOOOO
 (screenshot not actual gameplay lel)
 ![Screenshot (299)](https://user-images.githubusercontent.com/102939012/212456848-323d6e19-9f9a-4b2e-afad-ba00706b851f.png)
 
+-UPDATE 18: big one again ha haaaaaaaaa
+
+can you belief it????? ultra2lue+.... 6 flippin days away....
+
+![Screenshot (302)](https://user-images.githubusercontent.com/102939012/212810559-a31779e2-4d14-436d-81e6-f8510c4e489c.png)
+
 
