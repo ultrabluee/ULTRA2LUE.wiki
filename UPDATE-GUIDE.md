@@ -147,4 +147,18 @@ can you belief it????? ultra2lue+.... 6 flippin days away....
 
 ![Screenshot (302)](https://user-images.githubusercontent.com/102939012/212810559-a31779e2-4d14-436d-81e6-f8510c4e489c.png)
 
+-UPDATE 19: just gonna put the og desc here because too lazy
+
+INDEV 5.0:
+GRAVESTONE. Are you ready to face the most dangerous enemy of all, Yourself?
+-Removed the Hive-Worms mini-mini-boss
+-Added the Gravestone boss
+-Added the Gravestone attacks
+-Fixed minor Music glitches
+-Fixed minor damage glitches
+-Added the ability to actually obtain the three new powers
+
+![Screenshot (305)](https://user-images.githubusercontent.com/102939012/216222511-e982b67d-40a8-4396-8ce4-8aeb0594289a.png)
+
+
 
